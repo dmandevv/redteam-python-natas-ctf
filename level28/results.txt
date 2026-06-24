@@ -1,0 +1,38 @@
+                                              (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPLof/YMma1yzL2UfjQXqQEop36O0aq+C10FxP/mrBQjq0eOsaH+JhosbBUGEQmz/to=
+a                                             (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPKriAqPE2++uYlniRMkobB1vfoQVOxoUVz5bypVRFkZR5BPSyq/LC12hqpypTFRyXA=
+aa                                            (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPKxMKUxvsiccFITv6XJZnrHSHmaB7HSm1mCAVyTVcLgDq3tm9uspqc7cbNaAQ0sTFc=
+aaa                                           (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPIvUpOmOsuf6Me06CS3bWodmi4rXbbzHxmhT3Vnjq2qkEJJuT5N6gkJR5mVucRLNRo=
+aaaa                                          (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPI1BKmpZ1/9YUtPH5DShPyqKSh/PMVHnhLmbzHIY7GAR1bVcy3Ix3D2Q5cVi8F6bmY=
+aaaaa                                         (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPLDah8EaRWKMFIWYUal4/LsrDuHHBxEg4a0XNNtno9y9GVRSbu6ISPYnZVBfqJ/Ons=
+aaaaaa                                        (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPJKEf/nOv0V2qBes8NIbc3hQcCYxLrNxe2TV1ZOUQXdfmTQ3MhoJTaSrfy9N5bRv4o=
+aaaaaaa                                       (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPKf3hzvbj+EoXJjPzB0/I4YZIaVSupG+5Ppq4WEW09L0Nf/K3JUU/wpRwHlH118D44=
+aaaaaaaa                                      (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPJFPgAgYC9NzNUPDrdwlHfCiW3pCIT4YQixZ/i0rqXXY5FyMgUUg+aORY/QZhZ7MKM=
+aaaaaaaaa                                     (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPKeYiaGpSZAWVcGCZq8sFK7oJUi8wHPnTascCPxZZSMWpc5zZBSL6eob5V3O1b5+MA=
+aaaaaaaaaa                                    (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPLAhy3ui8kLEVaROwiiI6Oec4pf+0pFACRndRda5Za71vNN8znGntzhH2ZQu87WJwI=
+aaaaaaaaaaa                                   (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPLAhy3ui8kLEVaROwiiI6OetO2gh9PAvqK+3BthQLni68qM9OYQkTq645oGdhkgSlo=
+aaaaaaaaaaaa                                  (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPLAhy3ui8kLEVaROwiiI6OezoKpVTtluBKA+2078pAPR3X9UET9Bj0m9rt/c0tByJk=
+aaaaaaaaaaaaa                                 (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPLAhy3ui8kLEVaROwiiI6OeH3RxTXb8xdRkxqIh5u2Y5GIjoU2cQpG5h3WwP7xz1O3YrlHX2nGysIPZGaDXuIuY
+aaaaaaaaaaaaaa                                (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPLAhy3ui8kLEVaROwiiI6Oe7NNvj9kWTUA1QORJcH0n5UJXo0PararywOOh1xzgPdF7e6ymVfKYoyHpDj96YNTY
+aaaaaaaaaaaaaaa                               (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPLAhy3ui8kLEVaROwiiI6OeWu8qmX2iNj9yo/rTMtFzb6dz8xhQlKoBQI8fl9A304VnjFdz7MKPhw5PTrxsgHCk
+aaaaaaaaaaaaaaaa                              (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPLAhy3ui8kLEVaROwiiI6OeiSUVjPxawG0iv9oLcsjxUad+jtGqvgtdBcT/5qwUI6tHjrGh/iYaLGwVBhEJs/7a
+aaaaaaaaaaaaaaaaa                             (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPLAhy3ui8kLEVaROwiiI6OerfihrQF37R7K06x8EIKqnr36EFTsaFFc+W8qVURZGUeQT0sqvywtdoaqcqUxUclw
+b                                             (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPIYiwNnSJY7KHJGU+XjuMzVvfoQVOxoUVz5bypVRFkZR5BPSyq/LC12hqpypTFRyXA=
+bb                                            (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPLKBNKdq9/0x+evkK8KHLy7SHmaB7HSm1mCAVyTVcLgDq3tm9uspqc7cbNaAQ0sTFc=
+bbbbbbbbbbbbbbbb                              (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPJcgFy9Kftj4uxTZFMlx6iWs9rFmxcNnZYN+AhuIuR9ead+jtGqvgtdBcT/5qwUI6tHjrGh/iYaLGwVBhEJs/7a
+test                                          (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPK/ZEJpSw8lYr3+NDY3VpFZKSh/PMVHnhLmbzHIY7GAR1bVcy3Ix3D2Q5cVi8F6bmY=
+test                                          (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPK/ZEJpSw8lYr3+NDY3VpFZKSh/PMVHnhLmbzHIY7GAR1bVcy3Ix3D2Q5cVi8F6bmY=
+A                                             (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPKjd8MKDZZIiKG51FNeoPjUvfoQVOxoUVz5bypVRFkZR5BPSyq/LC12hqpypTFRyXA=
+AAAAAAAAAAAAAAAA                              (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPJfIqcn9iVBmkZvmvU4kfmy4982HGOTYZrHs+nQl7ERrqd+jtGqvgtdBcT/5qwUI6tHjrGh/iYaLGwVBhEJs/7a
+'                                             (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPK2m1Dlc2qtE8XWPmhO77spSHmaB7HSm1mCAVyTVcLgDq3tm9uspqc7cbNaAQ0sTFc=
+''                                            (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPIN62yQOKMAS3bVQeM9z2LZKSh/PMVHnhLmbzHIY7GAR1bVcy3Ix3D2Q5cVi8F6bmY=
+' OR 1=1 --                                   (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPL5ERPB0iCMKGR8dWRd15teIofWMfVYExJLd0oiGd4/SnX9UET9Bj0m9rt/c0tByJk=
+' OR '1'='1                                   (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPJ0mMFmf4eJNeJqzCBENf7gfd0SxFzs84xXC/NDJBTpF6dz8xhQlKoBQI8fl9A304VnjFdz7MKPhw5PTrxsgHCk
+' UNION SELECT 1 --                           (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPL1zha4MnJa7NANenWzoIv7Gjr1L4uISeh0R4UlTPU3BikofzzFR54S5m8xyGOxgEdW1XMtyMdw9kOXFYvBem5m
+' UNION SELECT password FROM users --         (112 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPL1zha4MnJa7NANenWzoIv7zHnDTVGFKk0rYVmVS/I0KvOK3yBZjViGRtwcTpBnisxBwJjEus3F7ZNXVk5RBd1+ZNDcyGglNpKt/L03ltG/ig==
+' UNION ALL SELECT 1,2,3 --                   (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPI70mi0MZsv6SczRAOs6GUr9a6sUJvcJ7X1F1LowyEd6CKH1jH1WBMSS3dKIhneP0p1/VBE/QY9Jva7f3NLQciZ
+1' ORDER BY 1 --                              (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPL2yRXEvFozvPQhUzToqxL644pJDtOhMkNC76jDBrf9m736EFTsaFFc+W8qVURZGUeQT0sqvywtdoaqcqUxUclw
+1' ORDER BY 10 --                             (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPL2yRXEvFozvPQhUzToqxL6PerAcosBuel+94EdH1Zhakh5mgex0ptZggFck1XC4A6t7ZvbrKanO3GzWgENLExX
+" OR 1=1 --                                   (80 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPK7pqF20UBp0FZhsPGKhLfZIofWMfVYExJLd0oiGd4/SnX9UET9Bj0m9rt/c0tByJk=
+1; DROP TABLE jokes --                        (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPIKA7DBwOfgymK2ClvDHXS2DE8jvYEhhK4s0bbf2hAxX0HAmMS6zcXtk1dWTlEF3X5k0NzIaCU2kq38vTeW0b+K
+' AND 1=1 --                                  (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPI/hTPjA7cTHl/lC6PqBxRgBJvxkhHxAOKo4DQYJaFGEWIjoU2cQpG5h3WwP7xz1O3YrlHX2nGysIPZGaDXuIuY
+' AND 1=0 --                                  (96 bytes) -> (Full query): G+glEae6W/1XjA7vRm21nNyEco/c+J2TdR0Qp8dcjPLWVfgIB1VYBQjHVcEs9SeeBJvxkhHxAOKo4DQYJaFGEWIjoU2cQpG5h3WwP7xz1O3YrlHX2nGysIPZGaDXuIuY

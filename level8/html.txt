@@ -1,0 +1,205 @@
+<code>
+ <span style="color: #000000">
+  <html>
+   <br/>
+   <head>
+    <br/>
+    <!-- This stuff in the header has nothing to do with the level -->
+    <br/>
+    <link rel="stylesheet" type="text css"="" href="http://natas.labs.overthewire.org/css/level.css">
+     <br/>
+     <link rel="stylesheet" href="http: css="" jquery-ui.css"="" natas.labs.overthewire.org="">
+     </link rel="stylesheet" href="http:>
+     <br/>
+     <link rel="stylesheet" href="http: css="" natas.labs.overthewire.org="" wechall.css"="">
+     </link rel="stylesheet" href="http:>
+     <br/>
+     <script src="http: jquery-1.9.1.js"="" js="" natas.labs.overthewire.org="">
+      <br/>
+      <script src="http: jquery-ui.js"="" js="" natas.labs.overthewire.org="">
+       <br/>
+       <script src=http: js="" natas.labs.overthewire.org="" wechall-data.js="">
+        <script src="http: js="" natas.labs.overthewire.org="" wechall.js"="">
+         <br/>
+         <script>
+          var wechallinfo = { "level": "natas8", "pass": "<censored>" };
+         </script>
+        </script src="http:>
+       </script src=http:>
+      </script src="http:>
+     </script src="http:>
+    </link rel="stylesheet" type="text>
+   </head>
+   <br/>
+   <body>
+    <br/>
+    <h1>
+     natas8
+    </h1>
+    <br/>
+    <div id="content">
+     <br/>
+     <br/>
+     <span style="color: #0000BB">
+      <?<br />
+      <br/>
+      $encodedSecret
+     </span>
+     <span style="color: #007700">
+      =
+     </span>
+     <span style="color: #DD0000">
+      "3d3d516343746d4d6d6c315669563362"
+     </span>
+     <span style="color: #007700">
+      ;
+      <br/>
+      <br/>
+      function
+     </span>
+     <span style="color: #0000BB">
+      encodeSecret
+     </span>
+     <span style="color: #007700">
+      (
+     </span>
+     <span style="color: #0000BB">
+      $secret
+     </span>
+     <span style="color: #007700">
+      ) {
+      <br/>
+      return
+     </span>
+     <span style="color: #0000BB">
+      bin2hex
+     </span>
+     <span style="color: #007700">
+      (
+     </span>
+     <span style="color: #0000BB">
+      strrev
+     </span>
+     <span style="color: #007700">
+      (
+     </span>
+     <span style="color: #0000BB">
+      base64_encode
+     </span>
+     <span style="color: #007700">
+      (
+     </span>
+     <span style="color: #0000BB">
+      $secret
+     </span>
+     <span style="color: #007700">
+      )));
+      <br/>
+      }
+      <br/>
+      <br/>
+      if(
+     </span>
+     <span style="color: #0000BB">
+      array_key_exists
+     </span>
+     <span style="color: #007700">
+      (
+     </span>
+     <span style="color: #DD0000">
+      "submit"
+     </span>
+     <span style="color: #007700">
+      ,
+     </span>
+     <span style="color: #0000BB">
+      $_POST
+     </span>
+     <span style="color: #007700">
+      )) {
+      <br/>
+      if(
+     </span>
+     <span style="color: #0000BB">
+      encodeSecret
+     </span>
+     <span style="color: #007700">
+      (
+     </span>
+     <span style="color: #0000BB">
+      $_POST
+     </span>
+     <span style="color: #007700">
+      [
+     </span>
+     <span style="color: #DD0000">
+      'secret'
+     </span>
+     <span style="color: #007700">
+      ]) ==
+     </span>
+     <span style="color: #0000BB">
+      $encodedSecret
+     </span>
+     <span style="color: #007700">
+      ) {
+      <br/>
+      print
+     </span>
+     <span style="color: #DD0000">
+      "Access granted. The password for natas9 is
+      <censored>
+       "
+      </censored>
+     </span>
+     <span style="color: #007700">
+      ;
+      <br/>
+      } else {
+      <br/>
+      print
+     </span>
+     <span style="color: #DD0000">
+      "Wrong secret"
+     </span>
+     <span style="color: #007700">
+      ;
+      <br/>
+      }
+      <br/>
+      }
+      <br/>
+     </span>
+     <span style="color: #0000BB">
+      ?&gt;
+      <br/>
+     </span>
+     <br/>
+     <form method=post>
+      <br/>
+      Input secret:
+      <input name=secret>
+       <br/>
+       <br/>
+       <input type=submit name=submit>
+        <br/>
+        <br/>
+        <br/>
+        <div id="viewsource">
+         <a href="index-source.html">
+          View sourcecode
+          <br/>
+          <br/>
+         </a href="index-source.html">
+        </div id="viewsource">
+       </input type=submit name=submit>
+      </input name=secret>
+     </form method=post>
+    </div id="content">
+   </body>
+   <br/>
+  </html>
+  <br/>
+ </span>
+</code>
+

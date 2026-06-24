@@ -1,0 +1,2 @@
+Key: b'eDWoeDWoeDWoeDWoeDWoeDWoeDWoeDWoeDWoeDWoe' (check for repeating pattern -> 'b'eDWo'')
+['The password for natas12 is yZdkjAYZRd3R7tq7T5kXMjMJlOIkzDeB<br>']
